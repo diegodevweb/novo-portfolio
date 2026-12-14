@@ -33,7 +33,7 @@
               Trabalho em um fluxo <strong class="text-primary">AI-First</strong>: quase todo o código que entrego é
               escrito por agentes de IA, em <strong class="text-white">Spec-Driven Development</strong> com hooks,
               guardrails e skills que eu mesmo escrevo. Um agente implementa, outro verifica, e eu reviso o que vai
-              para produção. Com esse método mantenho um sistema de NF-e usado por mais de 100 empresas e deixei
+              para produção. Com esse método desenvolvi um sistema de NF-e usado por mais de 100 empresas e deixei
               dashboards críticos da EVNT até 97% mais rápidos.
             </p>
 

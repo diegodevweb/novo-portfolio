@@ -101,9 +101,6 @@
                 <p class="text-body2 text-grey-3 q-mb-xs">
                   🏢 <strong>EVNT Group</strong> - Desenvolvedor Full Stack
                 </p>
-                <p class="text-body2 text-grey-3 q-mb-xs">
-                  🧾 <strong>Attimo</strong> - Sistema de NF-e (contrato)
-                </p>
               </div>
 
               <q-separator class="q-my-md" dark />
