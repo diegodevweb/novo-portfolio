@@ -14,7 +14,7 @@
         <div class="col-12 col-md-7" data-aos="fade-right">
           <div class="text-caption text-primary text-uppercase q-mb-sm text-weight-bold letter-spacing">
             <q-icon name="code" size="16px" class="q-mr-xs" />
-            Engenheiro de Software AI-First · Laravel | Node | Vue | React
+            Engenheiro de Software AI-First · Laravel | Node | Vue | Angular | React
           </div>
 
           <h1 class="hero-title text-h2 text-weight-bold q-mb-md">
@@ -165,6 +165,7 @@ const githubLink = 'https://github.com/diegodevweb'
 const mainStack = [
   { name: 'Node / Laravel', color: 'red-8', icon: null },
   { name: 'Vue', color: 'green-7', icon: null },
+  { name: 'Angular', color: 'red-6', icon: null },
   { name: 'React', color: 'blue-7', icon: null },
   { name: 'MySql', color: 'cyan-7', icon: null },
   { name: 'Postgres', color: 'orange-9', icon: null },

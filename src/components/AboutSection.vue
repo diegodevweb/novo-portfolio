@@ -24,7 +24,7 @@
 
             <p class="text-body1 text-grey-3 q-mb-md" style="line-height: 1.8;">
               Trabalho com <strong class="text-white">Node / Laravel</strong> no backend,
-              <strong class="text-white">Vue.js</strong> e <strong class="text-white">React.js</strong> no frontend, sempre com foco em
+              <strong class="text-white">Vue.js</strong>, <strong class="text-white">Angular</strong> e <strong class="text-white">React.js</strong> no frontend, sempre com foco em
               <strong class="text-primary">performance, segurança e manutenibilidade</strong>.
               Minhas entregas envolvem modelagem de dados, APIs escaláveis e integração entre serviços.
             </p>

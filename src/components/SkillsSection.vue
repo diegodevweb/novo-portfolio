@@ -282,6 +282,12 @@ const frontendSkills = [
     description: 'Composition API, componentes reutilizáveis e estado moderno',
   },
   {
+    name: 'Angular',
+    icon: 'mdi-angular',
+    color: 'red-6',
+    description: 'Backoffice e portal do cliente na EVNT, com TypeScript',
+  },
+  {
     name: 'Quasar Framework',
     icon: 'widgets',
     color: 'blue-7',

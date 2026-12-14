@@ -171,11 +171,12 @@ const jobs = [
     current: true,
     icon: 'event',
     color: 'deep-purple-6',
-    description: 'API Laravel 11 / PHP 8.2 multiempresa para eventos, hospedagem e marketplace, com milhões de ' +
-      'registros, servindo backoffice e portal do cliente em Angular. Fluxo AI-First em time: os agentes de IA ' +
-      'implementam praticamente todo o código, em Spec-Driven Development com BDD.',
+    description: 'Atuação full stack em plataforma multiempresa para eventos, hospedagem e marketplace, com milhões ' +
+      'de registros: API em Laravel 11 / PHP 8.2 e front-end em Angular no backoffice e no portal do cliente. ' +
+      'Fluxo AI-First em time: os agentes de IA implementam praticamente todo o código, em Spec-Driven Development com BDD.',
     achievements: [
       'Endpoints críticos de dashboard até 97% mais rápidos (22,9 s → 0,6 s; 9,8 s → 0,9 s), eliminando N+1 de agregação, hidratação excessiva de models e validações que geravam centenas de queries',
+      'Desenvolvimento de telas e funcionalidades em Angular no backoffice e no portal do cliente, integradas à API Laravel',
       'Fluxo AI-First com Spec-Driven Development e BDD: cenários de comportamento viram especificação, implementação e validação',
       'Pipeline com agentes de implementação e de revisão próprios do projeto; hooks de pre-commit e pre-push e guardrails barram o que foge do padrão antes do pull request',
       'Skills escritas por mim para os agentes do projeto, como o método de performance: medir antes de concluir e validar valores financeiros centavo a centavo antes de entregar',
@@ -184,7 +185,8 @@ const jobs = [
     ],
     technologies: [
       { name: 'Laravel 11 / PHP 8.2', color: 'red-8', icon: null },
-      { name: 'Angular', color: 'red-6', icon: null },
+      { name: 'Angular', color: 'red-6', icon: 'mdi-angular' },
+      { name: 'TypeScript', color: 'blue-7', icon: null },
       { name: 'MySQL', color: 'blue-8', icon: null },
       { name: 'Redis / SQS', color: 'red-7', icon: null },
       { name: 'Pest', color: 'pink-7', icon: null },
