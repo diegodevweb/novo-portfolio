@@ -303,6 +303,36 @@ const categories = [
 ]
 
 const projects: Project[] = [
+  {
+    id: 7,
+    title: 'Incident Tracker',
+    role: 'Full Stack Developer',
+    shortDescription: 'Central de incidentes em produção que recebe logs de erro de outros sistemas por webhook autenticado por cliente, com fluxo de atendimento, histórico e relatórios.',
+    fullDescription: 'Central de incidentes que recebe logs de erro de outros sistemas por webhook autenticado por cliente e organiza o atendimento: cada erro vira um incidente com fluxo de tratamento, histórico e relatórios. Back-end em Node.js com NestJS 11 e Prisma, front-end em Next.js e React 19, MySQL, Docker e armazenamento S3 (Cloudflare R2). Desenvolvido com agentes de IA no mesmo fluxo guiado por especificação que uso no dia a dia.',
+    category: 'platform',
+    icon: 'report_problem',
+    gradient: 'linear-gradient(135deg, #00814b 0%, #00c775 100%)',
+    company: 'Attimo Soluções',
+    period: '2026',
+    type: 'Em produção',
+    stack: ['NestJS 11', 'Next.js', 'React 19', 'Prisma', 'MySQL', 'Docker', 'S3 (Cloudflare R2)', 'Agentes de IA'],
+    tags: ['Webhooks', 'Observabilidade', 'AI-First', 'Spec-Driven'],
+    features: [
+      'Recebimento de logs de erro de outros sistemas via webhook',
+      'Autenticação do webhook por cliente',
+      'Fluxo de atendimento dos incidentes',
+      'Histórico completo de cada incidente',
+      'Relatórios de incidentes',
+      'Armazenamento de arquivos em S3 (Cloudflare R2)',
+      'Ambiente containerizado com Docker'
+    ],
+    challenges: [
+      'Receber erros de vários sistemas com autenticação isolada por cliente',
+      'Transformar logs soltos em um fluxo de atendimento rastreável',
+      'Entregar o projeto com agentes de IA guiados por especificação, do requisito ao deploy',
+      'Trabalhar em uma stack Node.js/React diferente do meu dia a dia em Laravel, com o mesmo padrão de qualidade'
+    ]
+  },
   // {
   //   id: 1,
   //   title: 'Sistema de Emissão de NFe/NFC-e',

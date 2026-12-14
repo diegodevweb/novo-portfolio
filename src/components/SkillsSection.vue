@@ -282,6 +282,12 @@ const frontendSkills = [
     description: 'Composition API, componentes reutilizáveis e estado moderno',
   },
   {
+    name: 'Angular',
+    icon: 'mdi-angular',
+    color: 'red-6',
+    description: 'Backoffice e portal do cliente na EVNT, com TypeScript',
+  },
+  {
     name: 'Quasar Framework',
     icon: 'widgets',
     color: 'blue-7',
@@ -321,6 +327,7 @@ const devopsTools = [
 ];
 
 const specialties = [
+  { name: 'Agentes de IA', icon: 'smart_toy', color: 'teal-7' },
   { name: 'APIs corporativas', icon: 'receipt_long', color: 'purple-7' },
   { name: 'Multi-tenancy', icon: 'business', color: 'blue-7' },
   { name: 'Sistemas integrados', icon: 'travel_explore', color: 'pink-7' },

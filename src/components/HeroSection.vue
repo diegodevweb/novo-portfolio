@@ -14,7 +14,7 @@
         <div class="col-12 col-md-7" data-aos="fade-right">
           <div class="text-caption text-primary text-uppercase q-mb-sm text-weight-bold letter-spacing">
             <q-icon name="code" size="16px" class="q-mr-xs" />
-            Fullstack Developer · Node | Laravel | Vue | React
+            Engenheiro de Software AI-First · Laravel | Node | Vue | Angular | React
           </div>
 
           <h1 class="hero-title text-h2 text-weight-bold q-mb-md">
@@ -28,9 +28,9 @@
 
           <p class="text-body1 text-grey-4 q-mb-lg q-mt-md" style="max-width: 600px; line-height: 1.8;">
             Construo <strong class="text-white">arquiteturas backend resilientes</strong> e interfaces que suportam
-            operações críticas.
-            Trabalho com APIs, processamento assíncrono, integrações de sistemas e plataformas escaláveis
-            para entregar valor duradouro aos negócios.
+            operações críticas, com um fluxo <strong class="text-white">AI-First</strong>: agentes de IA escrevem o
+            código, e eu respondo pela especificação, pela arquitetura, pelas verificações automáticas e pelo que
+            chega à produção.
           </p>
 
           <!-- Stats -->
@@ -99,7 +99,10 @@
                   Atualmente
                 </div>
                 <p class="text-body2 text-grey-3 q-mb-xs">
-                  🏢 <strong>Claro</strong> - Full Stack Developer
+                  🏢 <strong>EVNT Group</strong> - Desenvolvedor Full Stack
+                </p>
+                <p class="text-body2 text-grey-3 q-mb-xs">
+                  🧾 <strong>Attimo</strong> - Sistema de NF-e (contrato)
                 </p>
               </div>
 
@@ -128,11 +131,11 @@
           <div class="floating-badges">
             <q-badge color="primary" class="floating-badge badge-1" style="padding: 8px 12px;">
               <q-icon name="check_circle" size="16px" class="q-mr-xs" />
-              4 anos
+              5 anos
             </q-badge>
             <q-badge color="positive" class="floating-badge badge-2" style="padding: 8px 12px;">
               <q-icon name="code" size="16px" class="q-mr-xs" />
-              Backend Specialist
+              AI-First
             </q-badge>
           </div>
         </div>
@@ -162,17 +165,21 @@ const githubLink = 'https://github.com/diegodevweb'
 const mainStack = [
   { name: 'Node / Laravel', color: 'red-8', icon: null },
   { name: 'Vue', color: 'green-7', icon: null },
+  { name: 'Angular', color: 'red-6', icon: null },
   { name: 'React', color: 'blue-7', icon: null },
   { name: 'MySql', color: 'cyan-7', icon: null },
   { name: 'Postgres', color: 'orange-9', icon: null },
   { name: 'Docker', color: 'blue-6', icon: null },
   { name: 'Redis', color: 'red-7', icon: null },
   { name: 'CI/CD', color: 'purple-9', icon: null },
+  { name: 'Agentes de IA', color: 'primary', icon: 'smart_toy' },
 ]
 
 // Typing effect
 const texts = [
   'Desenvolvedor Fullstack',
+  'Engenharia de software AI-First',
+  'Agentes de IA guiados por especificação',
   'Engenharia de backend e APIs',
   'Sistemas escaláveis e resilientes',
   'Códigos que suportam operações críticas',
