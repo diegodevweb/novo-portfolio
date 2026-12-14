@@ -199,8 +199,8 @@ const jobs = [
   {
     title: 'Desenvolvedor responsável pelo sistema de NF-e',
     company: 'Attimo Soluções',
-    period: 'Mar/2025 - Atual (Contrato)',
-    current: true,
+    period: 'Mar/2025 - Set/2026 (Part-time)',
+    current: false,
     icon: 'receipt_long',
     color: 'primary',
     description: 'Sistema de emissão e importação de NF-e usado por mais de 100 empresas: Laravel 10 / PHP 8.3, ' +
