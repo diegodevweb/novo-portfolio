@@ -198,7 +198,7 @@ const jobs = [
   },
   {
     title: 'Desenvolvedor responsável pelo sistema de NF-e',
-    company: 'Attimo',
+    company: 'Attimo Soluções',
     period: 'Mar/2025 - Atual (Contrato)',
     current: true,
     icon: 'receipt_long',
@@ -213,6 +213,7 @@ const jobs = [
       'Várias frentes ao mesmo tempo, cada uma com seu agente em uma worktree do Git, mantendo produção e homologação em paralelo',
       'Auditoria de segurança em três fases, todas em produção, incluindo a correção de exposição de dados entre empresas',
       'Diagnóstico de causa raiz em produção: rejeições da SEFAZ, instabilidade de banco de dados e lentidão de tela (formulário com 60 itens de 3,8 s para 1,1 s)',
+      'Incident Tracker: central de incidentes que recebe logs de erro de outros sistemas por webhook autenticado por cliente, com fluxo de atendimento, histórico e relatórios (NestJS 11, Prisma, Next.js, React 19, Docker, S3), também desenvolvida com agentes de IA',
       'Preparação do sistema para a reforma tributária (IBS/CBS) e contato direto com o cliente: levantamento, proposta, documentação para usuários e suporte',
     ],
     technologies: [
@@ -224,6 +225,7 @@ const jobs = [
       { name: 'GitHub Actions', color: 'grey-8', icon: null },
       { name: 'Claude Code', color: 'deep-orange-7', icon: 'smart_toy' },
       { name: 'Mutation testing', color: 'pink-7', icon: null },
+      { name: 'NestJS / Next.js', color: 'grey-9', icon: null },
     ]
   },
   {
