@@ -6,7 +6,7 @@
         <div class="text-h5 text-primary text-weight-bold">Trajetória</div>
         <h2 class="text-h3 text-weight-bold q-mb-sm">Experiência Profissional</h2>
         <p class="text-body1 text-grey-4" style="max-width: 600px; margin: 0 auto;">
-          4 anos construindo soluções em diferentes segmentos e desafios
+          5 anos construindo soluções em diferentes segmentos, hoje com um fluxo AI-First
         </p>
       </div>
 
@@ -165,31 +165,92 @@ const toggleCard = (index: number) => {
 
 const jobs = [
   {
-    title: 'Fullstack Developer',
-    company: 'Claro',
-    period: 'Abr/2025',
+    title: 'Desenvolvedor Full Stack',
+    company: 'EVNT Group',
+    period: 'Jun/2026 - Atual',
     current: true,
+    icon: 'event',
+    color: 'deep-purple-6',
+    description: 'API Laravel 11 / PHP 8.2 multiempresa para eventos, hospedagem e marketplace, com milhões de ' +
+      'registros, servindo backoffice e portal do cliente em Angular. Fluxo AI-First em time: os agentes de IA ' +
+      'implementam praticamente todo o código, em Spec-Driven Development com BDD.',
+    achievements: [
+      'Endpoints críticos de dashboard até 97% mais rápidos (22,9 s → 0,6 s; 9,8 s → 0,9 s), eliminando N+1 de agregação, hidratação excessiva de models e validações que geravam centenas de queries',
+      'Fluxo AI-First com Spec-Driven Development e BDD: cenários de comportamento viram especificação, implementação e validação',
+      'Pipeline com agentes de implementação e de revisão próprios do projeto; hooks de pre-commit e pre-push e guardrails barram o que foge do padrão antes do pull request',
+      'Skills escritas por mim para os agentes do projeto, como o método de performance: medir antes de concluir e validar valores financeiros centavo a centavo antes de entregar',
+      'Geração de PDF, e-mails e exportações pesadas movidas para filas e streaming (Redis/SQS, chunkById), sem timeouts nem estouro de memória',
+      'Qualidade no CI: PHPStan nível 7 com regras próprias, Pest com 86–96% de cobertura nos services alterados e mutation testing com Infection',
+    ],
+    technologies: [
+      { name: 'Laravel 11 / PHP 8.2', color: 'red-8', icon: null },
+      { name: 'Angular', color: 'red-6', icon: null },
+      { name: 'MySQL', color: 'blue-8', icon: null },
+      { name: 'Redis / SQS', color: 'red-7', icon: null },
+      { name: 'Pest', color: 'pink-7', icon: null },
+      { name: 'PHPStan', color: 'indigo-6', icon: null },
+      { name: 'Infection', color: 'orange-8', icon: null },
+      { name: 'Agentes de IA', color: 'primary', icon: 'smart_toy' },
+      { name: 'Spec-Driven / BDD', color: 'teal-7', icon: null },
+    ]
+  },
+  {
+    title: 'Desenvolvedor responsável pelo sistema de NF-e',
+    company: 'Attimo',
+    period: 'Mar/2025 - Atual (Contrato)',
+    current: true,
+    icon: 'receipt_long',
+    color: 'primary',
+    description: 'Sistema de emissão e importação de NF-e usado por mais de 100 empresas: Laravel 10 / PHP 8.3, ' +
+      'Filament 3, Vue 3 com Inertia, multiempresa, integrado à SEFAZ e ao ERP GFSis. Desenvolvido com agentes de ' +
+      'IA da especificação ao deploy.',
+    achievements: [
+      'Cada entrega tem especificação, design, tarefas e validação, e sai por pull request (mais de 120) com deploy de homologação e produção via GitHub Actions',
+      'Cada entrega passa por um agente verificador independente; os testes são postos à prova com mutation testing, e o que escapa vira lição reaproveitada nas especificações seguintes',
+      'Decisões de arquitetura registradas com motivo, custo e escopo, com as mesmas regras de projeto valendo em Claude Code, Cursor, Windsurf e Codex',
+      'Várias frentes ao mesmo tempo, cada uma com seu agente em uma worktree do Git, mantendo produção e homologação em paralelo',
+      'Auditoria de segurança em três fases, todas em produção, incluindo a correção de exposição de dados entre empresas',
+      'Diagnóstico de causa raiz em produção: rejeições da SEFAZ, instabilidade de banco de dados e lentidão de tela (formulário com 60 itens de 3,8 s para 1,1 s)',
+      'Preparação do sistema para a reforma tributária (IBS/CBS) e contato direto com o cliente: levantamento, proposta, documentação para usuários e suporte',
+    ],
+    technologies: [
+      { name: 'Laravel 10 / PHP 8.3', color: 'red-8', icon: null },
+      { name: 'Filament 3', color: 'orange-7', icon: null },
+      { name: 'Vue 3 / Inertia', color: 'green-7', icon: null },
+      { name: 'Integração SEFAZ', color: 'red-5', icon: null },
+      { name: 'ERP', color: 'brown-6', icon: null },
+      { name: 'GitHub Actions', color: 'grey-8', icon: null },
+      { name: 'Claude Code', color: 'deep-orange-7', icon: 'smart_toy' },
+      { name: 'Mutation testing', color: 'pink-7', icon: null },
+    ]
+  },
+  {
+    title: 'Desenvolvedor Full Stack',
+    company: 'Hitss Brasil (cliente Claro)',
+    period: 'Abr/2025 - Mai/2026',
+    current: false,
     icon: 'code',
     color: 'red-8',
-    description: 'Desenvolvimento e modernização do sistema legado de incidentes, com foco em automações, web scraping e processamento assíncrono de grandes volumes de dados regulatórios de telecomunicações.',
+    description: 'Back-end PHP/Laravel e integrações entre plataformas internas de uma operação corporativa da Claro, ' +
+      'com painéis em Vue.js para grandes volumes de dados, automações, web scraping e processamento assíncrono.',
     achievements: [
-      'Desenvolvi sistema de web scraping robusto para extração automática de dados de sistema legado, com tratamento inteligente de sessões e timeouts',
-      'Implementei arquitetura de jobs em fila com Redis para processamento assíncrono de até 10.000+ registros simultâneos',
-      'Criei sistema de gerenciamento de sessões com auto-renovação e tratamento de expiração, reduzindo falhas em 95%',
-      'Implementei dashboard em Vue.js com tabelas dinâmicas, paginação server-side, filtros avançados e gráficos ApexCharts para visualização de dados regulatórios',
-      'Desenvolvi sistema de logs estruturados e monitoramento em tempo real de processos críticos com alertas automáticos',
-      'Otimizei queries MySQL complexas, reduzindo tempo de processamento de relatórios de 5min para 30s',
+      'Skill de contexto para agentes de IA no sistema legado (Laravel 7 + Vue 2): vocabulário de negócio, módulos e padrões de código, para que os agentes alterassem o legado sem quebrar regra de negócio',
+      'Guardrails a partir de code review: transformei os apontamentos recorrentes dos revisores em regras executáveis, bloqueantes ou de aviso, aplicadas a cada arquivo editado pelo agente e ao diff antes do pull request',
+      'Relatórios críticos até 37% mais rápidos com CTEs, índices e normalização de dados',
+      'Sistema de web scraping para extração automática de dados de sistema legado, com tratamento de sessões e timeouts',
+      'Arquitetura de jobs em fila com Redis para processamento assíncrono de grandes volumes de registros',
+      'Dashboard em Vue.js com paginação server-side, filtros avançados e gráficos ApexCharts',
     ],
     technologies: [
       { name: 'PHP / Laravel', color: 'red-8', icon: null },
       { name: 'Vue.js', color: 'green-7', icon: null },
-      { name: 'PHP 7.4', color: 'purple-7', icon: null },
       { name: 'Redis/Queues', color: 'red-7', icon: null },
       { name: 'Web Scraping', color: 'grey-7', icon: null },
       { name: 'MySQL', color: 'blue-5', icon: null },
       { name: 'Azure Devops', color: 'blue-9', icon: null },
       { name: 'Jenkins', color: 'yellow-9', icon: null },
       { name: 'Kafka', color: 'cyan-8', icon: null },
+      { name: 'Agentes de IA', color: 'primary', icon: 'smart_toy' },
     ]
   },
   {
@@ -221,31 +282,6 @@ const jobs = [
       { name: 'Payment APIs', color: 'green-8', icon: null }
     ]
   },
-  // {
-  //   title: 'Full Stack Developer',
-  //   company: 'Attimo Soluções',
-  //   period: '2024 - 2025 (Part-time)',
-  //   current: false,
-  //   icon: 'work',
-  //   color: 'primary',
-  //   description: 'Desenvolvimento e manutenção de sistemas fiscais complexos com arquitetura backend e frontend moderno. Implementação de emissão de NFe/NFC-e com integrações fiscais, gerenciamento de certificados digitais, multi-tenancy e painéis administrativos robustos.',
-  //   achievements: [
-  //     'Implementei sistema completo de emissão de NFe/NFC-e com integrações fiscais para múltiplos estados',
-  //     'Desenvolvi arquitetura multi-empresa com isolamento de dados e gestão de contexto',
-  //     'Criei sistema de importação automática de produtos com validações e tratamento de erros',
-  //     'Implementei gestão de certificados digitais A1 e A3 com renovação automática',
-  //     'Otimizei queries complexas reduzindo tempo de resposta em 60%'
-  //   ],
-  //   technologies: [
-  //     { name: 'PHP / Laravel', color: 'red-8', icon: null },
-  //     { name: 'Filament', color: 'orange-7', icon: null },
-  //     { name: 'MySql', color: 'blue-7', icon: null },
-  //     { name: 'Integração SEFAZ', color: 'red-5', icon: null },
-  //     { name: 'APIs Terceiros', color: 'green-7', icon: null },
-  //     { name: 'Soap', color: 'brown-8', icon: null },
-  //     { name: 'Docker', color: 'blue-6', icon: null }
-  //   ]
-  // },
   {
     title: 'Full Stack Developer',
     company: 'ProScore',
@@ -352,6 +388,8 @@ const jobs = [
 ]
 
 const technicalSkills = [
+  'Desenvolvimento AI-First com agentes de IA',
+  'Spec-Driven Development, hooks e guardrails',
   'Arquitetura de sistemas complexos',
   'Design Patterns (SOLID, Repository, Service)',
   'APIs RESTful e integrações',

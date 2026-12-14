@@ -321,6 +321,7 @@ const devopsTools = [
 ];
 
 const specialties = [
+  { name: 'Agentes de IA', icon: 'smart_toy', color: 'teal-7' },
   { name: 'APIs corporativas', icon: 'receipt_long', color: 'purple-7' },
   { name: 'Multi-tenancy', icon: 'business', color: 'blue-7' },
   { name: 'Sistemas integrados', icon: 'travel_explore', color: 'pink-7' },

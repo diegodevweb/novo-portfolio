@@ -6,7 +6,7 @@
         <div class="text-h5 text-primary text-weight-bold">Conheça mais</div>
         <h2 class="text-h3 text-weight-bold q-mb-sm">Sobre mim</h2>
         <p class="text-body1 text-grey-4" style="max-width: 600px; margin: 0 auto;">
-          Mais de 4 anos transformando ideias em sistemas que funcionam
+          5 anos transformando ideias em sistemas que funcionam
         </p>
       </div>
 
@@ -27,6 +27,14 @@
               <strong class="text-white">Vue.js</strong> e <strong class="text-white">React.js</strong> no frontend, sempre com foco em
               <strong class="text-primary">performance, segurança e manutenibilidade</strong>.
               Minhas entregas envolvem modelagem de dados, APIs escaláveis e integração entre serviços.
+            </p>
+
+            <p class="text-body1 text-grey-3 q-mb-md" style="line-height: 1.8;">
+              Trabalho em um fluxo <strong class="text-primary">AI-First</strong>: quase todo o código que entrego é
+              escrito por agentes de IA, em <strong class="text-white">Spec-Driven Development</strong> com hooks,
+              guardrails e skills que eu mesmo escrevo. Um agente implementa, outro verifica, e eu reviso o que vai
+              para produção. Com esse método mantenho um sistema de NF-e usado por mais de 100 empresas e deixei
+              dashboards críticos da EVNT até 97% mais rápidos.
             </p>
 
             <p class="text-body1 text-grey-3 q-mb-lg" style="line-height: 1.8;">
@@ -83,7 +91,7 @@
                     </q-avatar>
                   </q-item-section>
                   <q-item-section>
-                    <q-item-label class="text-weight-medium">+4 anos</q-item-label>
+                    <q-item-label class="text-weight-medium">5 anos</q-item-label>
                     <q-item-label caption class="text-grey-4">Desenvolvimento Web</q-item-label>
                   </q-item-section>
                 </q-item>
@@ -96,7 +104,7 @@
                   </q-item-section>
                   <q-item-section>
                     <q-item-label class="text-weight-medium">5+ empresas</q-item-label>
-                    <q-item-label caption class="text-grey-4">Claro, BetSolve, ProScore, etc</q-item-label>
+                    <q-item-label caption class="text-grey-4">EVNT, Attimo, Claro, ProScore, etc</q-item-label>
                   </q-item-section>
                 </q-item>
 
@@ -180,6 +188,11 @@ const strengths = [
     description: 'Design patterns e código limpo para fácil manutenção'
   },
   {
+    icon: 'smart_toy',
+    title: 'Engenharia com IA',
+    description: 'Agentes, Spec-Driven Development, hooks e guardrails'
+  },
+  {
     icon: 'hub',
     title: 'Integrações',
     description: 'APIs REST, pagamentos e sistemas legados'
@@ -191,10 +204,13 @@ const mainStack = [
   { name: 'APIs & Integrações', progress: 0.90, color: 'blue-7' },
   { name: 'Dados & Performance', progress: 0.85, color: 'blue-7' },
   { name: 'Docker / Redis', progress: 0.70, color: 'blue-6' },
-  { name: 'Git / CI-CD', progress: 0.80, color: 'orange-7' }
+  { name: 'Git / CI-CD', progress: 0.80, color: 'orange-7' },
+  { name: 'Agentes de IA / Claude Code', progress: 0.90, color: 'green-7' }
 ]
 
 const specialties = [
+  'Desenvolvimento AI-First',
+  'Spec-Driven Development',
   'APIs REST',
   'Arquitetura de Sistemas',
   'Filas e Jobs',
@@ -206,7 +222,7 @@ const specialties = [
 ]
 
 const stats = [
-  { icon: 'workspace_premium', value: '4+', label: 'Anos de experiência', color: 'primary' },
+  { icon: 'workspace_premium', value: '5', label: 'Anos de experiência', color: 'primary' },
   { icon: 'code', value: '15+', label: 'Projetos entregues', color: 'green-7' },
   { icon: 'business', value: '5+', label: 'Empresas', color: 'blue-7' },
   { icon: 'integration_instructions', value: '20+', label: 'Integrações', color: 'orange-7' }
